@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" id="WebApp_ID" version="2.5">
+  <display-name>nakshi-first-web-application1</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  <context-param>
+    <param-name>subject1</param-name>
+    <param-value>Science</param-value>
+  </context-param>
+  <context-param>
+    <param-name>subject2</param-name>
+    <param-value>Math</param-value>
+  </context-param>
+  <context-param>
+    <param-name>subject3</param-name>
+    <param-value>English</param-value>
+  </context-param>
+  <servlet>
+    <servlet-name>abc</servlet-name>
+    <servlet-class>com.royal.controller.FirstServlet</servlet-class>
+    <init-param>
+      <param-name>CLanguage</param-name>
+      <param-value>Dennies Ritchie</param-value>
+    </init-param>
+    <init-param>
+      <param-name>C++Language</param-name>
+      <param-value>Bjarne Stroustrup</param-value>
+    </init-param>
+    <init-param>
+      <param-name>JavaLanguage</param-name>
+      <param-value>James Gosling</param-value>
+    </init-param>
+    <init-param>
+      <param-name>PythonLanguage</param-name>
+      <param-value>Guido Van Rossum</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>abc</servlet-name>
+    <url-pattern>/xyz</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>com.royal.controller.LoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/loginServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <servlet-name>SecondServlet</servlet-name>
+    <servlet-class>com.royal.controller.SecondServlet</servlet-class>
+    <init-param>
+      <param-name>CLanguage</param-name>
+      <param-value>Dennies Ritchie</param-value>
+    </init-param>
+    <init-param>
+      <param-name>C++Language</param-name>
+      <param-value>Bjarne Stroustrup</param-value>
+    </init-param>
+    <init-param>
+      <param-name>JavaLanguage</param-name>
+      <param-value>James Gosling</param-value>
+    </init-param>
+    <init-param>
+      <param-name>PythonLanguage</param-name>
+      <param-value>Guido Van Rossum</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SecondServlet</servlet-name>
+    <url-pattern>/secondServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <servlet-name>ThirdServlet</servlet-name>
+    <servlet-class>com.royal.controller.ThirdServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ThirdServlet</servlet-name>
+    <url-pattern>/thirdServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <description></description>
+    <display-name>FourthServlet</display-name>
+    <servlet-name>FourthServlet</servlet-name>
+    <servlet-class>com.royal.controller.FourthServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>FourthServlet</servlet-name>
+    <url-pattern>/fourthServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+    <description></description>
+    <display-name>InsertStudentServlet</display-name>
+    <servlet-name>InsertStudentServlet</servlet-name>
+    <servlet-class>com.royal.controller.InsertStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>InsertStudentServlet</servlet-name>
+    <url-pattern>/insertStudent</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+    <description></description>
+    <display-name>LogoutServlet</display-name>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.royal.controller.LogoutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+</web-app>

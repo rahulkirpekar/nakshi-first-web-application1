@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>First Web Application</title>
+</head>
+<body>
+
+	<% 
+	    String user = (String) session.getAttribute("userName");
+	    if(user == null) 
+	    {
+	        response.sendRedirect("login.html");
+	        return;
+	    }
+	%>
+	<h1>Login Succssfully...</h1>
+	<h1>First web Application</h1>
+
+</body>
+</html>

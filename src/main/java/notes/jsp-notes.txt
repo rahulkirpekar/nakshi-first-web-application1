@@ -1,0 +1,107 @@
+JSP - Java Server Pages
+
+
+Servet---Java Code(90%) + HtmlCode(10)
+
+	html code    [javacode + html code]
+	home.html---->home.jsp
+
+Jsp---Java Code(10%) + HtmlCode(90)
+
+
+	jsp file---->convert into Servlet class
+
+	index.jsp--->Servlet---[index_jsp.java]
+	 home.jsp--->Servlet---[home_jsp.java]
+
+Servlet:-
+-------
+	==> compile[FirstServlet.java---->FirstServlet.class---run]
+Jsp:-
+-------
+index.jsp
+	==> index.jsp--[1. convert]-->index_jsp.java--->[2. compile]-->index_jsp.class---run--tomcat
+
+9--implicit objects:-
+-----------------
+	request
+	response
+	session	
+	out.print("Hello");
+
+
+1) Jsp:-
+---------------
+
+index.jsp---->index_jsp.java
+
+public class index_jsp extends HttpJspPage 
+{
+	void test1()
+	{
+
+	}
+	public service(HttpServletRequest request , HttpServletResponse respone)
+	{		
+		for(int i=1;i<=5;i++)
+		{
+
+		}
+		out.print(210);
+		Result is : out.print(test1(200,100));
+	}
+}
+
+	Scripting Elements:-
+	--------------------
+		1. Scriptlet Tag
+
+			<%
+				for(int i=1;i<=5;i++)
+				{
+				}
+			%>
+
+
+		2. expression tag
+
+			<%= 10+200 %>
+
+		3. declaration tag
+			
+			<%! 
+				int test1(int no1,int no2)
+				{
+					return (no1+no2);
+				}
+			%>
+
+			<%
+				int temp = test1(200,100);
+				out.print("Result is : " + temp);
+			%>		
+
+			Result is <%= test1(200,100); %>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

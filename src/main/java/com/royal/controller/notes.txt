@@ -1,0 +1,18 @@
+Data Sharing Scope:-
+--------------------
+	1) request:
+	------------
+			Object obj = request.getAttribute(String key);	
+					  | 		
+		 Student s1		  | 
+		FirstServlet----------->SecondServlet
+		request--store		  |
+		  |-----------------------|
+		  |			
+		request.setAttribute(String key,Object value);		
+
+
+
+
+	2) session
+	3) application
