@@ -119,5 +119,13 @@
     <url-pattern>/LogoutServlet</url-pattern>
   </servlet-mapping>
   
+  <filter>
+ 	<filter-name>AuthenticateFilter</filter-name>
+  	<filter-class>com.royal.filter.AuthenticateFilter</filter-class>
+  </filter>
+  <filter-mapping>
+  	<filter-name>AuthenticateFilter</filter-name>
+  	<url-pattern>/home.jsp</url-pattern>
+  </filter-mapping>
   
 </web-app>
