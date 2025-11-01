@@ -21,6 +21,9 @@
     <param-name>subject3</param-name>
     <param-value>English</param-value>
   </context-param>
+  <listener>
+  	<listener-class>com.royal.listener.TestHttpRequestListener</listener-class>
+  </listener>
   <servlet>
     <servlet-name>abc</servlet-name>
     <servlet-class>com.royal.controller.FirstServlet</servlet-class>
